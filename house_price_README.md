@@ -83,7 +83,7 @@ house-price-prediction/
 ## 👤 Author
 **Abhishek Mehta**
 - LinkedIn: [linkedin.com/in/abhishek-mehta-890599239](https://linkedin.com/in/abhishek-mehta-890599239)
-- Email: your email here
+- Email: abhishekaps999@gmail.com
 
 ## 📄 License
 MIT License
